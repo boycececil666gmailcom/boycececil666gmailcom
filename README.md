@@ -11,21 +11,19 @@
 
 ## Focus
 
-I am a **Pi-shaped (π-shaped) engineer** with dual core pillars in **System Design** and **AI Engineering**, supported by broad cross-functional competence across frontend, SRE, computer graphics, and trilingual communication (English, Japanese, Mandarin).
-
 ```text
-┌───────────────────────────────────────────────────────────────────────────┐
-│        frontend / SRE / graphics / English / Japanese / Mandarin /        │
-└───┬─────────────────────────────┬───────┬─────────────────────────────┬───┘
-    │                             │       │                             │
-    │     Project Management      │       │              AI             │
-    │                             │       │                             │
-    │  - Go                       │       │  - Python                   │
-    │  - Distributed Systems      │       │  - Academic Understanding   │
-    │  - High Concurrency         │       │  - Workflow                 │
-    │  - Storage & Caching        │       │  - Agentic                  │
-    │  - Resilience & Security    │       │  - Custom training          │
-    └─────────────────────────────┘       └─────────────────────────────┘
++---------------------------------------------------------------------------+
+|                    frontend / backend / SRE / graphics                    |
++---+-----------------------------+-------+-----------------------------+---+
+    |                             |       |                             |
+    |     Project Management      |       |              AI             |
+    |                             |       |                             |
+    |  - Multilingual (EN/JA/ZH)  |       |  - Python                   |
+    |  - Stakeholder Alignment    |       |  - Paper publication        |
+    |  - Roadmap & Milestones     |       |                             |
+    |  - Risk & Delivery Control  |       |                             |
+    |  - Cross-Team Facilitation  |       |  - Custom training          |
+    +-----------------------------+       +-----------------------------+
 ```
 
 ---
